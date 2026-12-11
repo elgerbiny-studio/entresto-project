@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Entresto®: Heterocyclic Features & Pharmaceutical Significance</title>
+<meta name="claude:search" content="Interactive academic poster website about the tetrazole ring in valsartan, the active component of Entresto (sacubitril/valsartan). Covers nomenclature, synthesis, reactions, ring chemistry, pharmacology and spectroscopy. Styled in maroon and gold with a scannable QR code. Also known as a medicinal chemistry project presentation.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chewy&family=Lobster+Two:ital,wght@1,700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--maroon:#800000;--maroon2:#5a0000;--gold:#f5b921;--leaf:#a8873f;--bg:#fff;--surf:#fff;--ink:#1d1d1d;--mut:#777;--line:#800000;--ghost:#ececec;--shadow:rgba(128,0,0,.12);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--maroon:#e8656b;--maroon2:#ff9a9f;--bg:#190808;--surf:#241010;--ink:#f3e9e7;--mut:#b49c99;--line:#c0474d;--ghost:#2c1616;--shadow:rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--maroon:#e8656b;--maroon2:#ff9a9f;--bg:#190808;--surf:#241010;--ink:#f3e9e7;--mut:#b49c99;--line:#c0474d;--ghost:#2c1616;--shadow:rgba(0,0,0,.4)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.7 "Nunito Sans",system-ui,sans-serif;overflow-x:hidden}
+.kanji{position:fixed;left:14px;bottom:10px;writing-mode:vertical-rl;font-size:44px;letter-spacing:.2em;color:var(--ghost);pointer-events:none;z-index:0;font-weight:700}
+.ribbon{position:absolute;left:0;top:0;width:min(46vw,420px);z-index:0;pointer-events:none}
+.branch{position:absolute;width:min(34vw,300px);pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+section{max-width:1040px;margin:0 auto;padding:84px 28px 20px;position:relative}
+h2{font:italic 700 clamp(38px,6vw,58px)/1.1 "Lobster Two",serif;color:var(--maroon);margin:0 0 26px}
+h1{font:400 clamp(36px,6.4vw,70px)/1.12 "Chewy",cursive;color:var(--maroon);margin:0;text-align:center}
+.chip{display:inline-block;font:400 18px "Chewy",cursive;color:#fff;background:var(--maroon);padding:3px 20px;border-radius:12px;margin:0 0 -16px 22px;position:relative;z-index:2;background-image:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 2px,transparent 2px 5px)}
+:root[data-theme="dark"] .chip,@media (prefers-color-scheme:dark){.chip{color:#190808}}
+.box{border:2px dashed var(--line);border-radius:26px;padding:34px 26px 24px;background:var(--surf);height:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:34px 26px}
+b{color:var(--maroon);font-weight:800}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding-top:100px}
+.hero .sub{font:italic 700 clamp(24px,3.4vw,36px) "Lobster Two",serif;color:var(--mut);margin:14px 0 38px}
+.mol{position:absolute;right:6%;top:50%;width:min(30vw,250px);opacity:.16;transform:translateY(-30%)}
+.team{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;max-width:900px;margin-top:20px}
+.team div{font:400 20px "Chewy",cursive;color:var(--ink)}
+.team small{display:block;font:400 15px "Chewy",cursive;color:var(--mut);opacity:.8}
+.hero .go{margin-top:40px;font:400 20px "Chewy",cursive;color:#fff;background:var(--maroon);padding:10px 32px;border-radius:30px;text-decoration:none}
+:root[data-theme="dark"] .go,@media (prefers-color-scheme:dark){.hero .go{color:#190808}}
+.go:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.lead{max-width:760px;font-size:19px}
+.valwrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px;align-items:center}
+.iupac{margin-top:26px;font-weight:800;overflow-wrap:anywhere}
+.iupac span{font:400 26px "Chewy",cursive;color:var(--maroon);margin-right:8px}
+.steps{display:grid;gap:18px}
+.step{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:start;border:2px dashed var(--line);border-radius:20px;padding:20px 22px;background:var(--surf)}
+.step .n{font:400 22px "Chewy",cursive;background:var(--maroon);color:#fff;border-radius:50%;width:44px;height:44px;display:grid;place-items:center}
+:root[data-theme="dark"] .n,@media (prefers-color-scheme:dark){.step .n{color:#190808}}
+.step h3{font:400 22px "Chewy",cursive;color:var(--maroon);margin:0 0 2px}
+.step p{margin:0}
+.tag{font:600 14px "Nunito Sans";color:var(--mut)}
+.rx p{margin:8px 0 0}
+.rx h3{font:400 22px "Chewy",cursive;color:var(--maroon);margin:0}
+.rx .eq{font-weight:800;background:rgba(245,185,33,.18);border-radius:10px;padding:8px 12px;margin-top:12px;overflow-wrap:anywhere}
+.stat{font:400 40px "Chewy",cursive;color:var(--maroon);line-height:1}
+.ms{display:flex;flex-direction:column;gap:6px}
+.pharma .box h3{font:400 22px "Chewy",cursive;color:var(--maroon);margin:0 0 6px}
+.pharma .box p{margin:0}
+.spec table{border-collapse:collapse;width:100%;font-size:15px}
+.spec th,.spec td{text-align:left;padding:7px 8px;border-bottom:1px solid rgba(128,0,0,.25)}
+.spec th{color:var(--maroon);font-weight:800}
+.refs li{margin-bottom:12px;overflow-wrap:anywhere}
+.refs a{color:var(--maroon)}
+.qrbox{display:flex;flex-wrap:wrap;gap:34px;align-items:center;justify-content:center;text-align:center}
+#qr{background:#fff;padding:16px;border-radius:20px;border:2px dashed #800000;min-width:212px;min-height:212px;display:grid;place-items:center}
+#qr img,#qr canvas{display:block}
+.thanks{text-align:center;padding:60px 28px 110px;font:400 clamp(60px,12vw,120px)/1 "Chewy",cursive;color:var(--maroon)}
+.thanks small{display:block;font:italic 700 clamp(24px,4vw,40px) "Lobster Two",serif;color:var(--mut);margin-top:6px}
+.jp{font:800 clamp(44px,8vw,80px) "Nunito Sans";color:var(--maroon);text-align:center;margin-top:40px}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:rise 1s ease both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
+@media print{.kanji{display:none}section{padding-top:30px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="br" viewBox="0 0 300 140"><path d="M10 120 C60 100 90 60 150 50 M150 50 C190 44 250 20 290 6" stroke="#8a6d2b" stroke-width="2" fill="none"/>
+<g fill="#a8873f"><ellipse cx="60" cy="92" rx="22" ry="8" transform="rotate(-30 60 92)"/><ellipse cx="110" cy="64" rx="22" ry="8" transform="rotate(-50 110 64)"/><ellipse cx="170" cy="42" rx="22" ry="8" transform="rotate(10 170 42)"/><ellipse cx="225" cy="26" rx="22" ry="8" transform="rotate(-20 225 26)"/><ellipse cx="270" cy="12" rx="18" ry="7"/></g>
+<g fill="#b3202a"><ellipse cx="85" cy="78" rx="10" ry="4" transform="rotate(-90 85 78)"/><ellipse cx="140" cy="54" rx="10" ry="4" transform="rotate(-70 140 54)"/><ellipse cx="200" cy="34" rx="10" ry="4" transform="rotate(-80 200 34)"/><ellipse cx="248" cy="18" rx="9" ry="4" transform="rotate(-90 248 18)"/></g></symbol>
+<symbol id="tz" viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#f5b921" opacity=".35"/><polygon points="60,20 98,48 83,93 37,93 22,48" fill="none" stroke="#f5b921" stroke-width="6" stroke-linejoin="round"/><g font-family="Nunito Sans,sans-serif" font-size="15" font-weight="800" text-anchor="middle" fill="#1d1d1d"><circle cx="60" cy="20" r="11" fill="#fff"/><text x="60" y="25">N</text><circle cx="98" cy="48" r="11" fill="#fff"/><text x="98" y="53">N</text><circle cx="83" cy="93" r="11" fill="#fff"/><text x="83" y="98">C</text><circle cx="37" cy="93" r="11" fill="#fff"/><text x="37" y="98">N</text><circle cx="22" cy="48" r="13" fill="#fff"/><text x="22" y="53">NH</text></g></symbol>
+</defs></svg>
+
+<svg class="ribbon" viewBox="0 0 400 300" fill="none"><path d="M-10 200 C60 150 140 120 170 70 C200 20 130 -10 95 40 C60 100 140 140 230 110" stroke="#800000" stroke-width="12" stroke-linecap="round"/></svg>
+<svg class="branch" style="right:0;top:0"><use href="#br"/></svg>
+<div class="kanji" aria-hidden="true">有機の世界</div>
+
+<main>
+<section class="hero" id="top">
+<svg class="mol" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--mut)" aria-hidden="true"><polygon points="60,10 103,35 103,85 60,110 17,85 17,35"/><polygon points="60,22 92,41 92,79 60,98 28,79 28,41" stroke-dasharray="3 4"/></svg>
+<h1>Entresto®: Heterocyclic Features &amp; Pharmaceutical Significance</h1>
+<div class="sub">Project overview</div>
+<div class="team">
+<div>Mohamed Sabry<small>“420250160”</small></div><div>Omar El-Gerbiny<small>“420250205”</small></div><div>Mohamed Gomaa<small>“420250197”</small></div><div>Ahmed Rezk<small>“420250192”</small></div><div>Mohamed Arafa<small>“420250190”</small></div><div>Ahmed Rady<small>“420250158”</small></div>
+</div>
+<a class="go" href="#abstract">Start reading</a>
+</section>
+
+<section id="abstract">
+<h2>Abstract</h2>
+<p class="lead"><b>Tetrazole ring</b> has proved its powerful approach in modern drug design, owing to its distinctive chemical and pharmacological properties. Its aromaticity, tautomerism, acidity, basicity, and reactivity enable diverse applications as bioisosteric pharmacophores. Tetrazole formation is efficiently represented by the <b>Demko–Sharpless synthesis</b>, while electrophilic substitution, nucleophilic substitution, acylation, sulphonation, and phosphorylation represent important pathways of ring reactivity. The pharmaceutical significance of this heterocycle is exemplified by <b>valsartan</b>, the tetrazole-containing component of sacubitril/valsartan (Entresto®), where selective AT<sub>1</sub> receptor antagonism is achieved. Structural characterization is supported by complementary <b>IR, NMR, and mass spectrometric</b> features.</p>
+</section>
+
+<section id="nomenclature">
+<h2>Ring Nomenclature</h2>
+<div class="valwrap">
+<p class="lead"><b>Tetrazole ring (highlighted in <span style="color:var(--gold)">gold</span>):</b> a carboxylic acid bioisostere that provides an acidic functionality and contributes to the physicochemical properties, target interactions, and pharmacological activity of valsartan.</p>
+<div><span class="chip">Valsartan</span>
+<div class="box" style="display:grid;place-items:center;gap:8px;text-align:center"><svg viewBox="0 0 120 120" width="190" role="img" aria-label="Tetrazole ring"><use href="#tz"/></svg><div class="stat">C₂₄H₂₉N₅O₃</div><div class="tag">Exact mass 435.2270 · Mol. wt. 435.5188</div></div></div>
+</div>
+<div class="iupac"><span>IUPAC:</span>N-pentanoyl-N-[[2'-(1H-tetrazol-5-yl)[1,1'-biphenyl]-4-yl]methyl]-L-valine</div>
+</section>
+
+<section id="synthesis">
+<h2>Ring Synthesis</h2>
+<div class="steps">
+<div class="step"><div class="n">1</div><div><h3>Reductive Amination</h3><p>The –NH₂ of <b>(S)-valine methyl ester</b> reacts with the –CHO of <b>4'-formylbiphenyl-2-carbonitrile</b> to form an imine, immediately reduced (NaBH₃CN) to a secondary amine linking the biphenyl and valine parts.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>N-Acylation</h3><p>The secondary amine reacts with <b>valeroyl chloride</b> (pentanoyl chloride) in the presence of <b>pyridine</b>, attaching a five-carbon acyl chain and forming a tertiary amide.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>Tetrazole Formation</h3><p>The nitrile (–C≡N) undergoes a [3+2] cycloaddition with <b>sodium azide</b> (NaN₃), assisted by tributyltin chloride (Bu₃SnCl) and TBAB, converting it into a 5-membered <b>tetrazole ring</b>.</p></div></div>
+<div class="step"><div class="n">4</div><div><h3>Ester Hydrolysis</h3><p>The methyl ester is cleaved with aqueous NaOH, then acidified (H⁺) to give the active carboxylic acid (–COOH) of the final <b>valsartan</b>.</p></div></div>
+</div>
+</section>
+
+<section id="demko">
+<h2>Demko–Sharpless Mechanism</h2>
+<p class="lead">The most common method for synthesizing <b>5-substituted 1H-tetrazoles</b> from nitriles and sodium azide using zinc catalysts.</p>
+<div class="steps" style="margin-top:24px">
+<div class="step"><div class="n">1</div><div><h3>Lewis-Acid</h3><p>Zn²⁺ binds the nitrile N lone pair; the nitrile carbon becomes more electrophilic.</p></div></div>
+<div class="step"><div class="n">2</div><div><h3>Azide attack</h3><p>Azide N attacks the nitrile C; C≡N π electrons move onto N, giving an imidoyl azide.</p></div></div>
+<div class="step"><div class="n">3</div><div><h3>Cyclization</h3><p>The imine N lone pair attacks the terminal azide N, forming the tetrazolate–Zn complex.</p></div></div>
+<div class="step"><div class="n">4</div><div><h3>Protonation</h3><p>Acid protonates the tetrazolate N; Zn²⁺ is released, giving the 5-substituted 1H-tetrazole.</p></div></div>
+</div>
+</section>
+
+<section id="reactions" class="rx">
+<h2>Reactions</h2>
+<div class="grid">
+<div class="box"><h3>Electrophilic substitution</h3><p>Mannich-type aminomethylation of the ring carbon.</p><div class="eq">R¹-tetrazole + HCHO + R²₂NH → CH₂NR²₂ product</div></div>
+<div class="box"><h3>Nucleophilic substitution</h3><p>Tetrazolate alkylation gives a mix of N1 and N2 products.</p><div class="eq">Tetrazolate + R²X → N1-R² + N2-R²</div></div>
+<div class="box"><h3>Acylation</h3><p>Acyl chloride with pyridine; N₂ is lost to give a 1,3,4-oxadiazole.</p><div class="eq">R¹-tetrazole + R²COCl, C₅H₅N → oxadiazole + N₂</div></div>
+<div class="box"><h3>Phosphorylation &amp; Sulphonylation</h3><p>N–P and N–S bonds form under basic conditions.</p><div class="eq">(C₆H₅O)₂P(O)Cl / 8-quinolinesulfonyl chloride, N(C₂H₅)₃</div></div>
+</div>
+</section>
+
+<section id="chemistry">
+<h2>Ring Chemistry</h2>
+<div class="grid" style="gap:44px 26px">
+<div><span class="chip">Acidity</span><div class="box">Tetrazole is a relatively <b>strong N-H acid</b>, with a typical pKa of about <b>4.5</b>. Deprotonation gives a resonance-stabilized <b>tetrazolate anion</b>.</div></div>
+<div><span class="chip">Basicity</span><div class="box">Despite their acidity, tetrazoles are <b>weak bases</b> because the nitrogens take part in the aromatic <b>π-electron</b> system. Protonation needs strongly acidic conditions.</div></div>
+<div><span class="chip">Aromaticity</span><div class="box">Tetrazole is <b>aromatic</b>, with a delocalized <b>6π-electron system</b> and high resonance stability. It shows <b>1H/2H tautomerism</b> by proton transfer between ring nitrogens.</div></div>
+<div><span class="chip">Reactivity</span><div class="box">Tetrazoles undergo <b>N- and C-functionalization</b>; tetrazolate ions readily undergo <b>alkylation</b>. <b>N1/N2 selectivity</b> depends on substituents and conditions.</div></div>
+</div>
+</section>
+
+<section id="pharmacology" class="pharma">
+<h2>Pharmacology</h2>
+<div class="grid" style="gap:30px 26px">
+<div class="box"><h3>Pharmacological Class</h3><p>Valsartan is an <b>angiotensin II receptor blocker (ARB)</b> and antihypertensive. It acts on the <b>renin–angiotensin–aldosterone system (RAAS)</b>.</p></div>
+<div class="box"><h3>Mechanism of Action</h3><p>Blocks angiotensin II at its AT₁ receptors, preventing <b>vasoconstriction and aldosterone secretion</b>: vasodilation, less sodium and water retention, lower blood pressure and <b>cardiac workload</b>.</p></div>
+<div class="box"><h3>Target / Receptor</h3><p>The <b>angiotensin II type 1 (AT₁) receptor</b>. Selective antagonism blocks the major cardiovascular effects while angiotensin II can still interact with other receptor subtypes.</p></div>
+<div class="box"><h3>Route of Administration</h3><p>Taken <b>orally</b> as tablets or capsules, <b>with or without food</b>. Consistent administration is recommended.</p></div>
+<div class="box"><h3>Indications</h3><p>Primarily <b>hypertension</b> and <b>heart failure</b>; also selected patients after <b>myocardial infarction</b>.</p></div>
+<div class="box"><h3>Dosing</h3><p>Varies with indication, age, renal function and response. For adult hypertension, commonly started at <b>80–160 mg once daily</b>, then adjusted. <span class="tag">(FDA, 2026)</span></p></div>
+</div>
+</section>
+
+<section id="spectroscopy" class="spec">
+<h2>Spectroscopy</h2>
+<div class="grid" style="gap:44px 26px">
+<div><span class="chip">Mass Spectroscopy</span><div class="box ms"><div class="stat">436.2</div><div>[M+H]⁺ peak for C₂₄H₂₉N₅O₃ (exact mass 435.2270). Other peaks: 458.1 and 474.1 (adducts), 418.2, 207.1.</div></div></div>
+<div><span class="chip">IR Spectroscopy</span><div class="box"><table><tr><th>Band (cm⁻¹)</th><th>Region</th></tr><tr><td>~2900–3000</td><td>C–H / broad N–H, O–H</td></tr><tr><td>1732</td><td>Acid C=O</td></tr><tr><td>1600</td><td>Amide C=O / aromatic</td></tr><tr><td>1473, 1410</td><td>Aromatic / C–N</td></tr><tr><td>759</td><td>Aromatic C–H bend</td></tr></table></div></div>
+<div><span class="chip">NMR Spectroscopy</span><div class="box"><table><tr><th>δ (ppm)</th><th>Assignment</th></tr><tr><td>12.64</td><td>Acidic proton (COOH / tetrazole N–H)</td></tr><tr><td>7.0–7.7</td><td>Biphenyl aromatic H</td></tr><tr><td>4.1–4.6</td><td>N–CH₂ and α-CH</td></tr><tr><td>0.7–2.6</td><td>Pentanoyl chain and valine CH₃ / CH</td></tr></table></div></div>
+</div>
+</section>
+
+<section id="conclusion">
+<h2>Conclusion</h2>
+<p class="lead">Overall, the tetrazole moiety demonstrates a strong relationship between molecular structure and pharmaceutical function. Its aromaticity, acidity, tautomerism, and reactivity provide distinctive chemical properties that support its use in medicinal chemistry. In valsartan, the <b>5-substituted tetrazole group acts as a carboxylic acid bioisostere</b>, contributing to the compound’s acidity, ionization behavior, and AT₁ receptor binding. Its characteristic IR, NMR, and MS features support reliable identification. The tetrazole ring is therefore a valuable pharmacophore, showing how heterocyclic incorporation can influence <b>drug potency, physicochemical properties, and therapeutic performance</b>.</p>
+</section>
+
+<section id="references" class="refs">
+<h2>References</h2>
+<ul class="lead" style="padding-left:20px">
+<li>Ardiana, F., Suciati, &amp; Indrayanto, G. (2015). Valsartan. <i>Profiles of drug substances, excipients and related methodology</i> (Vol. 40, pp. 431–493). Academic Press. <a href="https://doi.org/10.1016/bs.podrm.2015.01.004">doi.org/10.1016/bs.podrm.2015.01.004</a></li>
+<li>Herr, R. J. (2002). 5-Substituted-1H-tetrazoles as carboxylic acid isosteres. <i>Bioorganic &amp; Medicinal Chemistry, 10</i>(11), 3379–3393. <a href="https://doi.org/10.1016/S0968-0896(02)00239-0">doi.org/10.1016/S0968-0896(02)00239-0</a></li>
+<li>Neochoritis, C. G., Zhao, T., &amp; Dömling, A. (2019). Tetrazoles via multicomponent reactions. <i>Chemical Reviews, 119</i>(3), 1970–2042. <a href="https://doi.org/10.1021/acs.chemrev.8b00564">doi.org/10.1021/acs.chemrev.8b00564</a></li>
+<li>U.S. Food and Drug Administration. (2026). <i>Diovan (valsartan) tablets: Prescribing information.</i> U.S. Department of Health and Human Services.</li>
+<li>Vishwakarma, R., Gadipelly, C., &amp; Mannepalli, L. K. (2022). Advances in tetrazole synthesis—An overview. <i>ChemistrySelect, 7</i>(29), e202200706. <a href="https://doi.org/10.1002/slct.202200706">doi.org/10.1002/slct.202200706</a></li>
+</ul>
+</section>
+
+<section id="thanks">
+<h2>Acknowledgement</h2>
+<p class="lead">We would like to express our sincere gratitude to <b>Dr. Sherif Hammad, Dr. Dina Othman, and Dr. Tamer Nasr</b> for their guidance and valuable academic contributions throughout this project. Special appreciation is also extended to our teaching assistants, <b>Nesreen Ahmed, Menna Ayman, and Mohamed Hmeida</b>, for their constructive feedback and support.</p>
+<div class="jp">ありがとう!</div>
+</section>
+
+<section id="qrsec">
+<div class="box qrbox">
+<div id="qr" role="img" aria-label="QR code that opens this page"></div>
+<div style="max-width:380px;text-align:left"><h2 style="margin-bottom:10px">Scan to open</h2><p style="margin:0">Point your phone camera at the code to open this page and read the full project.</p></div>
+</div>
+</section>
+
+<div class="thanks">Thank You<small>For your attention</small></div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+(function(){
+var el=document.getElementById('qr');
+try{
+new QRCode(el,{text:location.href.split('#')[0],width:180,height:180,colorDark:"#800000",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
+}catch(e){el.textContent=location.href.split('#')[0];el.style.color="#800000";el.style.fontSize="13px";el.style.overflowWrap="anywhere"}
+})();
+</script>
+</body>
+</html>
