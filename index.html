@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Entresto®: Heterocyclic Features & Pharmaceutical Significance</title>
-<meta name="claude:search" content="Interactive academic poster website about the tetrazole ring in valsartan, the active component of Entresto (sacubitril/valsartan). Covers nomenclature, synthesis, reactions, ring chemistry, pharmacology and spectroscopy. Styled in maroon and gold with a scannable QR code. Also known as a medicinal chemistry project presentation.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Lobster+Two:ital,wght@1,700&family=Nunito+Sans:wght@400;600;800&display=swap" rel="stylesheet">
@@ -33,6 +32,12 @@ b{color:var(--maroon);font-weight:800}
 .team{display:flex;flex-wrap:wrap;gap:10px 34px;justify-content:center;max-width:900px;margin-top:20px}
 .team div{font:400 20px "Chewy",cursive;color:var(--ink)}
 .team small{display:block;font:400 15px "Chewy",cursive;color:var(--mut);opacity:.8}
+.thx{margin-top:46px;display:flex;flex-direction:column;align-items:center;gap:16px}
+.thx .lbl{font:italic 700 clamp(22px,3vw,30px) "Lobster Two",serif;color:var(--maroon);letter-spacing:.5px;text-shadow:0 0 14px var(--shadow)}
+.thx .row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
+.frame{min-width:190px;padding:14px 26px;border-radius:18px;background:var(--surf);border:2px solid var(--maroon);box-shadow:0 0 10px var(--maroon),0 0 28px var(--shadow),inset 0 0 14px var(--shadow);font:400 21px "Chewy",cursive;color:var(--ink);text-align:center}
+.frame small{display:block;font:400 14px "Chewy",cursive;color:var(--mut);margin-top:2px}
+@media(prefers-reduced-motion:no-preference){.frame{animation:glow 3.2s ease-in-out infinite alternate}.frame:nth-child(2){animation-delay:.5s}.frame:nth-child(3){animation-delay:1s}@keyframes glow{from{box-shadow:0 0 6px var(--maroon),0 0 18px var(--shadow),inset 0 0 10px var(--shadow)}to{box-shadow:0 0 16px var(--maroon),0 0 40px var(--shadow),inset 0 0 18px var(--shadow)}}}
 .hero .go{margin-top:40px;font:400 20px "Chewy",cursive;color:#fff;background:var(--maroon);padding:10px 32px;border-radius:30px;text-decoration:none}
 :root[data-theme="dark"] .go,@media (prefers-color-scheme:dark){.hero .go{color:#190808}}
 .go:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -67,6 +72,33 @@ b{color:var(--maroon);font-weight:800}
 .jp{font:800 clamp(44px,8vw,80px) "Nunito Sans";color:var(--maroon);text-align:center;margin-top:40px}
 @media(prefers-reduced-motion:no-preference){.hero h1{animation:rise 1s ease both}@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}}
 @media print{.kanji{display:none}section{padding-top:30px}}
+
+#pg{position:fixed;top:0;left:0;height:4px;width:0;z-index:99;background:linear-gradient(90deg,var(--maroon),var(--gold));box-shadow:0 0 10px var(--maroon)}
+.rv{opacity:0;transform:translateY(28px) scale(.97);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+.fl{position:absolute;border-radius:50%;border:2px solid var(--maroon);opacity:.25;pointer-events:none;animation:fl 9s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-34px) scale(1.25)}}
+@keyframes spin{to{transform:translateY(-30%) rotate(360deg)}}
+.mol{animation:spin 50s linear infinite}
+.hero .go{transition:transform .25s,box-shadow .25s}.hero .go:hover{transform:scale(1.08);box-shadow:0 0 22px var(--maroon)}
+.team div{transition:transform .25s}.team div:hover{transform:translateY(-4px) scale(1.06)}
+.frame{transition:transform .3s}.frame:hover{transform:translateY(-5px) scale(1.05)}
+.sim{margin-top:34px;text-align:center}
+.sim h3{font:400 24px "Chewy",cursive;color:var(--maroon);margin:0 0 4px}
+.sim p{margin:0 0 12px;color:var(--mut)}
+.sim button{font:400 17px "Chewy",cursive;color:#fff;background:var(--maroon);border:0;border-radius:22px;padding:6px 20px;margin:4px;cursor:pointer}
+:root[data-theme="dark"] .sim button,@media (prefers-color-scheme:dark){.sim button{color:#190808}}
+.sim input{width:min(100%,360px);accent-color:var(--maroon)}
+.dots{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:14px auto;max-width:360px}
+.dots i{width:26px;height:26px;border-radius:50%;border:2px solid var(--maroon);transition:background .4s,box-shadow .4s}
+.dots i.on{background:var(--maroon);box-shadow:0 0 10px var(--maroon)}
+.sim svg{max-width:100%;height:auto}
+.at{opacity:0;transform:translate(var(--dx),var(--dy));transition:all 1s cubic-bezier(.2,.8,.2,1)}
+.go2 .at{opacity:1;transform:none}
+.rb{fill:none;stroke:var(--maroon);stroke-width:4;stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.2s ease 1.2s}
+.go2 .rb{stroke-dashoffset:0}
+.rg{fill:var(--maroon);opacity:0;transition:opacity 1s ease 2.2s}.go2 .rg{opacity:.18}
+@media(prefers-reduced-motion:reduce){.mol,.fl{animation:none}}
 </style>
 </head>
 <body>
@@ -88,6 +120,15 @@ b{color:var(--maroon);font-weight:800}
 <div class="sub">Project overview</div>
 <div class="team">
 <div>Mohamed Sabry<small>“420250160”</small></div><div>Omar El-Gerbiny<small>“420250205”</small></div><div>Mohamed Gomaa<small>“420250197”</small></div><div>Ahmed Rezk<small>“420250192”</small></div><div>Mohamed Arafa<small>“420250190”</small></div><div>Ahmed Rady<small>“420250158”</small></div>
+</div>
+<div class="thx">
+<div class="lbl">✦ Special Thanks ✦</div>
+<div class="row">
+<div class="frame">Dr. Sherif Hammad</div>
+<div class="frame">Dr. Dina Othman</div>
+<div class="frame">Dr. Nesreen Ahmed</div>
+<div class="frame">Dr. Menna Ayman</div>
+</div>
 </div>
 <a class="go" href="#abstract">Start reading</a>
 </section>
@@ -126,6 +167,14 @@ b{color:var(--maroon);font-weight:800}
 <div class="step"><div class="n">3</div><div><h3>Cyclization</h3><p>The imine N lone pair attacks the terminal azide N, forming the tetrazolate–Zn complex.</p></div></div>
 <div class="step"><div class="n">4</div><div><h3>Protonation</h3><p>Acid protonates the tetrazolate N; Zn²⁺ is released, giving the 5-substituted 1H-tetrazole.</p></div></div>
 </div>
+<div class="sim"><h3>Ring formation, live</h3><p>[3+2] cycloaddition: the azide N₃⁻ adds to the nitrile C≡N and closes the five-membered tetrazole ring.</p>
+<svg id="rsvg" viewBox="0 0 220 210" width="260" role="img" aria-label="Animated tetrazole ring formation"><g transform="translate(0 0)"><polygon class="rg" points="110,40 176.6,88.4 151.1,166.6 68.9,166.6 43.4,88.4"/><polygon class="rb" pathLength="1" points="110,40 176.6,88.4 151.1,166.6 68.9,166.6 43.4,88.4 110,40"/></g>
+<g transform="translate(110 40)"><g class="at" style="--dx:0px;--dy:-60px"><circle r="17" fill="#f5b921"/><text y="6" text-anchor="middle" font-size="17" font-family="Chewy" fill="#3a0000">C</text></g></g>
+<g transform="translate(176.6 88.4)"><g class="at" style="--dx:90px;--dy:-30px"><circle r="17" fill="var(--maroon)"/><text y="6" text-anchor="middle" font-size="17" font-family="Chewy" fill="#fff">N</text></g></g>
+<g transform="translate(151.1 166.6)"><g class="at" style="--dx:80px;--dy:60px"><circle r="17" fill="var(--maroon)"/><text y="6" text-anchor="middle" font-size="17" font-family="Chewy" fill="#fff">N</text></g></g>
+<g transform="translate(68.9 166.6)"><g class="at" style="--dx:-80px;--dy:60px"><circle r="17" fill="var(--maroon)"/><text y="6" text-anchor="middle" font-size="17" font-family="Chewy" fill="#fff">N</text></g></g>
+<g transform="translate(43.4 88.4)"><g class="at" style="--dx:-90px;--dy:-30px"><circle r="17" fill="var(--maroon)"/><text y="6" text-anchor="middle" font-size="17" font-family="Chewy" fill="#fff">N</text></g></g></svg>
+<div><button id="rbtn" type="button">↻ Replay</button></div></div>
 </section>
 
 <section id="reactions" class="rx">
@@ -146,6 +195,10 @@ b{color:var(--maroon);font-weight:800}
 <div><span class="chip">Aromaticity</span><div class="box">Tetrazole is <b>aromatic</b>, with a delocalized <b>6π-electron system</b> and high resonance stability. It shows <b>1H/2H tautomerism</b> by proton transfer between ring nitrogens.</div></div>
 <div><span class="chip">Reactivity</span><div class="box">Tetrazoles undergo <b>N- and C-functionalization</b>; tetrazolate ions readily undergo <b>alkylation</b>. <b>N1/N2 selectivity</b> depends on substituents and conditions.</div></div>
 </div>
+<div class="sim box" style="height:auto"><h3>Acidity simulator (pKa ≈ 4.5)</h3><p>Move the pH and watch tetrazole (N–H) lose its proton to become tetrazolate (N⁻), like a carboxylic acid.</p>
+<input id="ph" type="range" min="0" max="10" step="0.1" value="1.5" aria-label="pH"><div id="pht" style="font:400 20px Chewy,cursive;color:var(--maroon)"></div>
+<div class="dots" id="dots"></div><div>
+<button type="button" data-p="1.5">Stomach pH 1.5</button><button type="button" data-p="7.4">Blood pH 7.4</button></div></div>
 </section>
 
 <section id="pharmacology" class="pharma">
@@ -158,6 +211,10 @@ b{color:var(--maroon);font-weight:800}
 <div class="box"><h3>Indications</h3><p>Primarily <b>hypertension</b> and <b>heart failure</b>; also selected patients after <b>myocardial infarction</b>.</p></div>
 <div class="box"><h3>Dosing</h3><p>Varies with indication, age, renal function and response. For adult hypertension, commonly started at <b>80–160 mg once daily</b>, then adjusted. <span class="tag">(FDA, 2026)</span></p></div>
 </div>
+<div class="sim box" style="height:auto"><h3>AT₁ receptor simulation</h3><p>Angiotensin II (gold) binds AT₁ receptors and constricts the vessel. Add valsartan (maroon) to block them.</p>
+<svg id="at1" viewBox="0 0 360 180" width="420" role="img" aria-label="Angiotensin II blocked by valsartan"><rect id="w1" x="10" width="340" height="16" rx="8" fill="var(--maroon)" opacity=".75"/><rect id="w2" x="10" width="340" height="16" rx="8" fill="var(--maroon)" opacity=".75"/><g id="rc"></g><g id="pt"></g></svg>
+<div id="bp" style="font:400 26px Chewy,cursive;color:var(--maroon)"></div>
+<div><button id="vb" type="button">Give valsartan</button></div></div>
 </section>
 
 <section id="spectroscopy" class="spec">
@@ -187,7 +244,7 @@ b{color:var(--maroon);font-weight:800}
 
 <section id="thanks">
 <h2>Acknowledgement</h2>
-<p class="lead">We would like to express our sincere gratitude to <b>Dr. Sherif Hammad, Dr. Dina Othman, and Dr. Tamer Nasr</b> for their guidance and valuable academic contributions throughout this project. Special appreciation is also extended to our teaching assistants, <b>Nesreen Ahmed, Menna Ayman, and Mohamed Hmeida</b>, for their constructive feedback and support.</p>
+<p class="lead">We would like to express our sincere gratitude to <b>Dr. Sherif Hammad, Dr. Dina Othman, and Dr. Tamer Nasr</b> for their guidance and valuable academic contributions throughout this project. Special appreciation is also extended to our teaching assistants, <b>Dr. Nesreen Ahmed, Dr. Menna Ayman, and Mohamed Hmeida</b>, for their constructive feedback and support.</p>
 <div class="jp">ありがとう!</div>
 </section>
 
@@ -208,6 +265,45 @@ var el=document.getElementById('qr');
 try{
 new QRCode(el,{text:location.href.split('#')[0],width:180,height:180,colorDark:"#800000",colorLight:"#ffffff",correctLevel:QRCode.CorrectLevel.M});
 }catch(e){el.textContent=location.href.split('#')[0];el.style.color="#800000";el.style.fontSize="13px";el.style.overflowWrap="anywhere"}
+})();
+</script>
+
+<script>
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var pg=document.createElement('div');pg.id='pg';document.body.appendChild(pg);
+addEventListener('scroll',function(){var h=document.documentElement;pg.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+var hero=document.querySelector('.hero');
+if(hero&&!rm)for(var i=0;i<9;i++){var f=document.createElement('span');f.className='fl';var z=14+Math.random()*30;f.style.cssText='width:'+z+'px;height:'+z+'px;left:'+(Math.random()*92)+'%;top:'+(10+Math.random()*80)+'%;animation-delay:'+(-Math.random()*9)+'s;animation-duration:'+(7+Math.random()*6)+'s';hero.appendChild(f)}
+function cu(e){var t=parseFloat(e.textContent),st=performance.now();(function k(n){var r=Math.min((n-st)/1500,1);e.textContent=(t*r).toFixed(1);if(r<1)requestAnimationFrame(k)})(st)}
+var rs=document.getElementById('rsvg');
+function play(){rs.classList.remove('go2');void rs.getBoundingClientRect();rs.classList.add('go2')}
+document.getElementById('rbtn').onclick=play;
+if('IntersectionObserver' in window&&!rm){
+var els=document.querySelectorAll('h2,.lead,.box,.step,.chip,.eq,.sim');
+els.forEach(function(e,i){e.classList.add('rv');e.style.transitionDelay=(i%3)*90+'ms'});
+var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');if(x.target.classList.contains('ms')){cu(x.target.querySelector('.stat'))}if(x.target.contains(rs))play();io.unobserve(x.target)}})},{threshold:.15});
+els.forEach(function(e){io.observe(e)});
+}else{rs.classList.add('go2')}
+/* pH simulator */
+var d=document.getElementById('dots'),ph=document.getElementById('ph'),pt=document.getElementById('pht'),dd=[];
+for(var i=0;i<20;i++){var c=document.createElement('i');d.appendChild(c);dd.push(c)}
+function up(){var v=+ph.value,fr=1/(1+Math.pow(10,4.5-v));pt.textContent='pH '+v.toFixed(1)+' → '+(fr*100).toFixed(fr<.01?2:1)+'% ionized (N⁻)';dd.forEach(function(c,i){c.classList.toggle('on',i<Math.round(fr*20))})}
+ph.oninput=up;up();
+document.querySelectorAll('[data-p]').forEach(function(b){b.onclick=function(){ph.value=b.dataset.p;up()}});
+/* AT1 simulation */
+var NS='http://www.w3.org/2000/svg',on=false,gap=40,bpv=150,rx=[60,130,200,270],ps=[],rc=document.getElementById('rc'),ptg=document.getElementById('pt'),w1=document.getElementById('w1'),w2=document.getElementById('w2'),bp=document.getElementById('bp'),vb=document.getElementById('vb'),val=[];
+function mk(t,a,par){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);par.appendChild(e);return e}
+rx.forEach(function(x){mk('path',{d:'M'+(x-10)+' 20 L'+(x)+' 34 L'+(x+10)+' 20',fill:'none',stroke:'var(--ink)','stroke-width':4,'stroke-linecap':'round'},rc);val.push(mk('rect',{x:x-13,y:34,width:26,height:12,rx:6,fill:'var(--maroon)',stroke:'#f5b921','stroke-width':2,opacity:0},rc))});
+for(var i=0;i<7;i++){ps.push({e:mk('circle',{r:6,fill:'#f5b921'},ptg),x:Math.random()*340+10,y:90,t:rx[i%4],s:0})}
+vb.onclick=function(){on=!on;vb.textContent=on?'Remove valsartan':'Give valsartan';val.forEach(function(v){v.setAttribute('opacity',on?1:0)})};
+function fr(){var gt=on?118:62,bt=on?120:150;gap+=(gt-gap)*.04;bpv+=(bt-bpv)*.04;var m=90;w1.setAttribute('y',m-gap/2-16);w2.setAttribute('y',m+gap/2);
+var ty=m-gap/2+2;rc.setAttribute('transform','translate(0 '+(m-gap/2-30)+')');
+ps.forEach(function(p){var tx=p.t,tyy=m-gap/2+22;var dx=tx-p.x,dy=tyy-p.y;var L=Math.hypot(dx,dy)||1;
+if(on&&L<26){p.x-=dx/L*5;p.y-=dy/L*5+2;p.s=8}else if(!on&&L<8){p.x=Math.random()*340+10;p.y=m+gap/2-30;p.t=rx[Math.random()*4|0]}else{p.x+=dx/L*1.4+(p.s>0?(Math.random()-.5)*3:0);p.y+=dy/L*1.4;if(p.s>0)p.s--}
+p.e.setAttribute('cx',p.x);p.e.setAttribute('cy',p.y)});
+bp.textContent='BP ≈ '+Math.round(bpv)+' / '+Math.round(bpv*.63)+' mmHg';requestAnimationFrame(fr)}
+if(!rm)fr();else{bp.textContent='BP ≈ 150 / 95 mmHg'}
 })();
 </script>
 </body>
